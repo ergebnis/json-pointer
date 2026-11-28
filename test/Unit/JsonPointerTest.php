@@ -416,6 +416,11 @@ final class JsonPointerTest extends Framework\TestCase
                 ReferenceToken::fromString('foo'),
                 JsonPointer::fromJsonString('/foo'),
             ],
+            'pointer-and-reference-token-from-escaped-string' => [
+                JsonPointer::fromJsonString('/foo'),
+                ReferenceToken::fromJsonString('bar~1baz'),
+                JsonPointer::fromJsonString('/foo/bar~1baz'),
+            ],
             'pointer-and-reference-token-from-int' => [
                 JsonPointer::fromJsonString('/foo'),
                 ReferenceToken::fromInt(9000),
@@ -424,11 +429,6 @@ final class JsonPointerTest extends Framework\TestCase
             'pointer-and-reference-token-from-unescaped-string' => [
                 JsonPointer::fromJsonString('/foo'),
                 ReferenceToken::fromString('bar/baz'),
-                JsonPointer::fromJsonString('/foo/bar~1baz'),
-            ],
-            'pointer-and-reference-token-from-escaped-string' => [
-                JsonPointer::fromJsonString('/foo'),
-                ReferenceToken::fromJsonString('bar~1baz'),
                 JsonPointer::fromJsonString('/foo/bar~1baz'),
             ],
         ];

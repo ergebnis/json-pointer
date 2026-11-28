@@ -223,11 +223,6 @@ final class ReferenceTokenTest extends Framework\TestCase
                 ' ',
                 '%20',
             ],
-            'word' => [
-                'foo',
-                'foo',
-                'foo',
-            ],
             'tilde' => [
                 '~',
                 '~0',
@@ -287,6 +282,11 @@ final class ReferenceTokenTest extends Framework\TestCase
                 'foo😆bar',
                 'foo😆bar',
                 'foo%F0%9F%98%86bar',
+            ],
+            'word' => [
+                'foo',
+                'foo',
+                'foo',
             ],
         ];
 
